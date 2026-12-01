@@ -1,0 +1,5 @@
+sentence-transformers>=2.7
+chromadb>=0.5
+pypdf>=4.0
+python-dotenv>=1.0
+groq>=0.9
